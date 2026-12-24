@@ -1,0 +1,16 @@
+# 不提交离线应用、授权文件或用户诊断
+*.msix
+*.appx
+*.msixbundle
+*.appxbundle
+*License*.xml
+安装诊断-*.txt
+*.log
+*.zip
+*.7z
+*.pfx
+*.pem
+.env
+.env.*
+Thumbs.db
+Desktop.ini
